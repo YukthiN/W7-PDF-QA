@@ -3,14 +3,14 @@
 “I built a RAG pipeline that retrieves the most relevant book passages using embeddings and FAISS, and uses a quantized Mistral-7B model with a 32K context window to generate accurate, context-grounded answers without truncation.”
 
 
-# 📚 Book Character Q&A + Summarization
+#  Book Character Q&A + Summarization
 ### Week 7 Project — RAG Pipeline on T4 GPU
 
 A Retrieval-Augmented Generation (RAG) system that lets you upload any book as a PDF and ask questions about characters, plot, themes, and get summaries — powered by Mistral-7B running on a free Google Colab T4 GPU.
 
 ---
 
-## 🎯 What It Does
+##  What It Does
 
 - Upload any book PDF (tested on Animal Farm + 1984 by George Orwell)
 - Ask natural language questions: *"Who is Napoleon and what does he do?"*
@@ -20,7 +20,7 @@ A Retrieval-Augmented Generation (RAG) system that lets you upload any book as a
 
 ---
 
-## 🏗 Pipeline Architecture
+##  Pipeline Architecture
 
 ```
 PDF
@@ -62,7 +62,7 @@ Answer / Summary
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Component | Tool | Why |
 |---|---|---|
@@ -76,7 +76,7 @@ Answer / Summary
 
 ---
 
-## 📊 Key Numbers
+##  Key Numbers
 
 | Parameter | Value |
 |---|---|
@@ -99,7 +99,7 @@ Answer / Summary
 
 ---
 
-## 🚀 How to Run
+
 
 ### Requirements
 - Google Colab with T4 GPU runtime  
@@ -126,7 +126,7 @@ Run Cells 1–3 and 7–8, then uncomment and run **Cell 13** to reload the save
 
 ---
 
-## 💬 Example Queries
+##  Example Queries
 
 ```
 Q: Who is Napoleon and what does he do on Animal Farm?
@@ -142,7 +142,7 @@ summarize: the ending of Animal Farm
 ---
 
 
-## 📁 Files
+##  Files
 
 ```
 ├── book_qa_summarization.ipynb   # Main notebook
@@ -153,7 +153,7 @@ summarize: the ending of Animal Farm
 
 ---
 
-## 📚 Curriculum Context
+##  Curriculum Context
 
 This project is part of a self-directed ML learning roadmap:
 
@@ -166,7 +166,7 @@ This project is part of a self-directed ML learning roadmap:
 
 ---
 
-## 🔗 References
+##  References
 
 - [Mistral-7B-Instruct-v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2)
 - [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
